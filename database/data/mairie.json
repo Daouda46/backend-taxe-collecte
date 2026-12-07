@@ -1,0 +1,2060 @@
+{
+ "_lisezmoi": "Paramétrage de la mairie. Toute la liste des quartiers, marchés, taxes, catégories et activités affichée dans l'application vient de ce fichier : modifiez-le ici, sans toucher au code. Plus tard, le même contenu sera servi par l'API de la mairie.",
+ "commune": {
+  "id": "korhogo",
+  "nom": "Korhogo",
+  "region": "Région du Poro – District des Savanes",
+  "maire": "M. le Maire de Korhogo",
+  "receveur": "Recette municipale de Korhogo",
+  "prefixeRecu": "KRG",
+  "prefixeCode": "KRG",
+  "sourceContour": "OpenStreetMap, relation 19449281 « Commune de Korhogo » (décret n° 80-1078 du 19 septembre 1980). Limite à faire valider par les services techniques de la mairie.",
+  "contour": [
+   [
+    9.41788,
+    -5.64473
+   ],
+   [
+    9.41791,
+    -5.64454
+   ],
+   [
+    9.41785,
+    -5.64445
+   ],
+   [
+    9.41776,
+    -5.64438
+   ],
+   [
+    9.41764,
+    -5.64434
+   ],
+   [
+    9.41752,
+    -5.64433
+   ],
+   [
+    9.41729,
+    -5.6443
+   ],
+   [
+    9.41718,
+    -5.6443
+   ],
+   [
+    9.41684,
+    -5.6443
+   ],
+   [
+    9.41674,
+    -5.64429
+   ],
+   [
+    9.4165,
+    -5.64422
+   ],
+   [
+    9.41639,
+    -5.64418
+   ],
+   [
+    9.41629,
+    -5.64413
+   ],
+   [
+    9.4162,
+    -5.64407
+   ],
+   [
+    9.41604,
+    -5.64393
+   ],
+   [
+    9.4159,
+    -5.64374
+   ],
+   [
+    9.41584,
+    -5.64365
+   ],
+   [
+    9.41578,
+    -5.64354
+   ],
+   [
+    9.41554,
+    -5.64331
+   ],
+   [
+    9.41543,
+    -5.64328
+   ],
+   [
+    9.41517,
+    -5.64322
+   ],
+   [
+    9.41506,
+    -5.64319
+   ],
+   [
+    9.41496,
+    -5.64313
+   ],
+   [
+    9.41487,
+    -5.64307
+   ],
+   [
+    9.41477,
+    -5.64299
+   ],
+   [
+    9.4147,
+    -5.6429
+   ],
+   [
+    9.41463,
+    -5.64281
+   ],
+   [
+    9.41454,
+    -5.64272
+   ],
+   [
+    9.41445,
+    -5.64268
+   ],
+   [
+    9.41433,
+    -5.64265
+   ],
+   [
+    9.4142,
+    -5.64261
+   ],
+   [
+    9.4141,
+    -5.64257
+   ],
+   [
+    9.41401,
+    -5.64251
+   ],
+   [
+    9.41382,
+    -5.64239
+   ],
+   [
+    9.41372,
+    -5.64233
+   ],
+   [
+    9.41362,
+    -5.64225
+   ],
+   [
+    9.41353,
+    -5.64219
+   ],
+   [
+    9.41343,
+    -5.64213
+   ],
+   [
+    9.41334,
+    -5.64207
+   ],
+   [
+    9.41315,
+    -5.64198
+   ],
+   [
+    9.41305,
+    -5.64194
+   ],
+   [
+    9.41284,
+    -5.64185
+   ],
+   [
+    9.41199,
+    -5.64125
+   ],
+   [
+    9.41139,
+    -5.64057
+   ],
+   [
+    9.41079,
+    -5.6402
+   ],
+   [
+    9.41033,
+    -5.63999
+   ],
+   [
+    9.40991,
+    -5.63937
+   ],
+   [
+    9.40941,
+    -5.63883
+   ],
+   [
+    9.40925,
+    -5.63868
+   ],
+   [
+    9.409,
+    -5.63841
+   ],
+   [
+    9.40876,
+    -5.63816
+   ],
+   [
+    9.40868,
+    -5.6381
+   ],
+   [
+    9.40849,
+    -5.63799
+   ],
+   [
+    9.40823,
+    -5.63777
+   ],
+   [
+    9.40817,
+    -5.63769
+   ],
+   [
+    9.4081,
+    -5.6376
+   ],
+   [
+    9.40805,
+    -5.6375
+   ],
+   [
+    9.40805,
+    -5.63739
+   ],
+   [
+    9.40801,
+    -5.63706
+   ],
+   [
+    9.40797,
+    -5.63696
+   ],
+   [
+    9.4079,
+    -5.63689
+   ],
+   [
+    9.4077,
+    -5.63676
+   ],
+   [
+    9.40662,
+    -5.63651
+   ],
+   [
+    9.40639,
+    -5.63643
+   ],
+   [
+    9.40619,
+    -5.6363
+   ],
+   [
+    9.40604,
+    -5.63613
+   ],
+   [
+    9.40576,
+    -5.63554
+   ],
+   [
+    9.40553,
+    -5.63515
+   ],
+   [
+    9.4052,
+    -5.63485
+   ],
+   [
+    9.40492,
+    -5.63447
+   ],
+   [
+    9.40475,
+    -5.6343
+   ],
+   [
+    9.40457,
+    -5.63419
+   ],
+   [
+    9.40442,
+    -5.63404
+   ],
+   [
+    9.40433,
+    -5.63385
+   ],
+   [
+    9.40422,
+    -5.63368
+   ],
+   [
+    9.40408,
+    -5.63352
+   ],
+   [
+    9.4039,
+    -5.6334
+   ],
+   [
+    9.40374,
+    -5.63326
+   ],
+   [
+    9.40344,
+    -5.63295
+   ],
+   [
+    9.40326,
+    -5.63282
+   ],
+   [
+    9.40307,
+    -5.63272
+   ],
+   [
+    9.40265,
+    -5.63267
+   ],
+   [
+    9.40244,
+    -5.63257
+   ],
+   [
+    9.40225,
+    -5.63247
+   ],
+   [
+    9.40199,
+    -5.63239
+   ],
+   [
+    9.40175,
+    -5.63197
+   ],
+   [
+    9.40163,
+    -5.63193
+   ],
+   [
+    9.40145,
+    -5.63198
+   ],
+   [
+    9.40116,
+    -5.63196
+   ],
+   [
+    9.40101,
+    -5.63184
+   ],
+   [
+    9.40087,
+    -5.63185
+   ],
+   [
+    9.40071,
+    -5.63179
+   ],
+   [
+    9.40055,
+    -5.63163
+   ],
+   [
+    9.40039,
+    -5.63158
+   ],
+   [
+    9.40011,
+    -5.63155
+   ],
+   [
+    9.39976,
+    -5.63156
+   ],
+   [
+    9.39902,
+    -5.63159
+   ],
+   [
+    9.39889,
+    -5.63156
+   ],
+   [
+    9.39855,
+    -5.63141
+   ],
+   [
+    9.39832,
+    -5.6313
+   ],
+   [
+    9.39817,
+    -5.63132
+   ],
+   [
+    9.39739,
+    -5.63128
+   ],
+   [
+    9.39721,
+    -5.63108
+   ],
+   [
+    9.39696,
+    -5.63092
+   ],
+   [
+    9.39675,
+    -5.63092
+   ],
+   [
+    9.41797,
+    -5.60242
+   ],
+   [
+    9.48007,
+    -5.60516
+   ],
+   [
+    9.48094,
+    -5.6057
+   ],
+   [
+    9.48204,
+    -5.60609
+   ],
+   [
+    9.48316,
+    -5.60638
+   ],
+   [
+    9.48384,
+    -5.60656
+   ],
+   [
+    9.48417,
+    -5.60663
+   ],
+   [
+    9.48486,
+    -5.6068
+   ],
+   [
+    9.48548,
+    -5.60695
+   ],
+   [
+    9.4861,
+    -5.60711
+   ],
+   [
+    9.48687,
+    -5.60728
+   ],
+   [
+    9.48734,
+    -5.60742
+   ],
+   [
+    9.48756,
+    -5.60747
+   ],
+   [
+    9.48822,
+    -5.60762
+   ],
+   [
+    9.48842,
+    -5.60764
+   ],
+   [
+    9.48891,
+    -5.60771
+   ],
+   [
+    9.48909,
+    -5.6075
+   ],
+   [
+    9.49641,
+    -5.62139
+   ],
+   [
+    9.49688,
+    -5.6246
+   ],
+   [
+    9.49752,
+    -5.6269
+   ],
+   [
+    9.49839,
+    -5.62935
+   ],
+   [
+    9.49837,
+    -5.62991
+   ],
+   [
+    9.49851,
+    -5.63036
+   ],
+   [
+    9.49857,
+    -5.63101
+   ],
+   [
+    9.49886,
+    -5.63217
+   ],
+   [
+    9.49924,
+    -5.63262
+   ],
+   [
+    9.49946,
+    -5.63309
+   ],
+   [
+    9.49961,
+    -5.63383
+   ],
+   [
+    9.49998,
+    -5.63487
+   ],
+   [
+    9.5003,
+    -5.63612
+   ],
+   [
+    9.50096,
+    -5.63808
+   ],
+   [
+    9.50176,
+    -5.63951
+   ],
+   [
+    9.50196,
+    -5.64009
+   ],
+   [
+    9.50125,
+    -5.64118
+   ],
+   [
+    9.50103,
+    -5.64174
+   ],
+   [
+    9.50083,
+    -5.64259
+   ],
+   [
+    9.50057,
+    -5.64309
+   ],
+   [
+    9.48785,
+    -5.65209
+   ],
+   [
+    9.4724,
+    -5.66471
+   ],
+   [
+    9.4498,
+    -5.66591
+   ]
+  ]
+ },
+ "quartiers": [
+  {
+   "id": "commerce",
+   "nom": "Commerce (Centre-ville)",
+   "centre": [
+    9.4585,
+    -5.6305
+   ],
+   "source": "Grand marché / centre-ville (OSM)",
+   "contour": [
+    [
+     9.46899,
+     -5.62008
+    ],
+    [
+     9.46743,
+     -5.62805
+    ],
+    [
+     9.45056,
+     -5.64168
+    ],
+    [
+     9.4484,
+     -5.63768
+    ],
+    [
+     9.44917,
+     -5.6347
+    ],
+    [
+     9.45908,
+     -5.61682
+    ]
+   ]
+  },
+  {
+   "id": "koko",
+   "nom": "Koko",
+   "centre": [
+    9.46312,
+    -5.6363
+   ],
+   "source": "OSM place=suburb",
+   "contour": [
+    [
+     9.45056,
+     -5.64168
+    ],
+    [
+     9.46743,
+     -5.62805
+    ],
+    [
+     9.4702,
+     -5.64076
+    ],
+    [
+     9.46629,
+     -5.64809
+    ],
+    [
+     9.45164,
+     -5.64644
+    ]
+   ]
+  },
+  {
+   "id": "haoussabougou",
+   "nom": "Haoussabougou",
+   "centre": [
+    9.47478,
+    -5.63372
+   ],
+   "source": "OSM place=suburb",
+   "contour": [
+    [
+     9.49183,
+     -5.61339
+    ],
+    [
+     9.4918,
+     -5.6135
+    ],
+    [
+     9.47912,
+     -5.63816
+    ],
+    [
+     9.4702,
+     -5.64076
+    ],
+    [
+     9.46743,
+     -5.62805
+    ],
+    [
+     9.46899,
+     -5.62008
+    ]
+   ]
+  },
+  {
+   "id": "sossoribougou",
+   "nom": "Sossoribougou",
+   "centre": [
+    9.4778,
+    -5.64425
+   ],
+   "source": "OSM marché de Sossoribougou",
+   "contour": [
+    [
+     9.4883,
+     -5.65177
+    ],
+    [
+     9.48785,
+     -5.65209
+    ],
+    [
+     9.47705,
+     -5.66091
+    ],
+    [
+     9.46629,
+     -5.64809
+    ],
+    [
+     9.4702,
+     -5.64076
+    ],
+    [
+     9.47912,
+     -5.63816
+    ]
+   ]
+  },
+  {
+   "id": "residentiel",
+   "nom": "Résidentiel",
+   "centre": [
+    9.48523,
+    -5.63917
+   ],
+   "source": "OSM petit marché du Résidentiel 3",
+   "contour": [
+    [
+     9.4895,
+     -5.65092
+    ],
+    [
+     9.4883,
+     -5.65177
+    ],
+    [
+     9.47912,
+     -5.63816
+    ],
+    [
+     9.4918,
+     -5.6135
+    ]
+   ]
+  },
+  {
+   "id": "dyegbe",
+   "nom": "Dyégbé",
+   "centre": [
+    9.49518,
+    -5.63979
+   ],
+   "source": "OSM place=hamlet",
+   "contour": [
+    [
+     9.49208,
+     -5.61318
+    ],
+    [
+     9.49641,
+     -5.62139
+    ],
+    [
+     9.49688,
+     -5.6246
+    ],
+    [
+     9.49752,
+     -5.6269
+    ],
+    [
+     9.49839,
+     -5.62935
+    ],
+    [
+     9.49837,
+     -5.62991
+    ],
+    [
+     9.49851,
+     -5.63036
+    ],
+    [
+     9.49857,
+     -5.63101
+    ],
+    [
+     9.49886,
+     -5.63217
+    ],
+    [
+     9.49924,
+     -5.63262
+    ],
+    [
+     9.49946,
+     -5.63309
+    ],
+    [
+     9.49961,
+     -5.63383
+    ],
+    [
+     9.49998,
+     -5.63487
+    ],
+    [
+     9.5003,
+     -5.63612
+    ],
+    [
+     9.50096,
+     -5.63808
+    ],
+    [
+     9.50176,
+     -5.63951
+    ],
+    [
+     9.50196,
+     -5.64009
+    ],
+    [
+     9.50125,
+     -5.64118
+    ],
+    [
+     9.50103,
+     -5.64174
+    ],
+    [
+     9.50083,
+     -5.64259
+    ],
+    [
+     9.50057,
+     -5.64309
+    ],
+    [
+     9.4895,
+     -5.65092
+    ],
+    [
+     9.4918,
+     -5.6135
+    ],
+    [
+     9.49183,
+     -5.61339
+    ]
+   ]
+  },
+  {
+   "id": "nouveau-quartier",
+   "nom": "Nouveau Quartier",
+   "centre": [
+    9.46061,
+    -5.65888
+   ],
+   "source": "OSM petit marché du Nouveau Quartier",
+   "contour": [
+    [
+     9.47705,
+     -5.66091
+    ],
+    [
+     9.4724,
+     -5.66471
+    ],
+    [
+     9.4498,
+     -5.66591
+    ],
+    [
+     9.44186,
+     -5.66064
+    ],
+    [
+     9.45164,
+     -5.64644
+    ],
+    [
+     9.46629,
+     -5.64809
+    ]
+   ]
+  },
+  {
+   "id": "teguere",
+   "nom": "Téguéré",
+   "centre": [
+    9.43693,
+    -5.64234
+   ],
+   "source": "OSM place=neighbourhood",
+   "contour": [
+    [
+     9.41788,
+     -5.64473
+    ],
+    [
+     9.41791,
+     -5.64454
+    ],
+    [
+     9.41785,
+     -5.64445
+    ],
+    [
+     9.41776,
+     -5.64438
+    ],
+    [
+     9.41764,
+     -5.64434
+    ],
+    [
+     9.41752,
+     -5.64433
+    ],
+    [
+     9.41729,
+     -5.6443
+    ],
+    [
+     9.41718,
+     -5.6443
+    ],
+    [
+     9.41684,
+     -5.6443
+    ],
+    [
+     9.41674,
+     -5.64429
+    ],
+    [
+     9.4165,
+     -5.64422
+    ],
+    [
+     9.41639,
+     -5.64418
+    ],
+    [
+     9.41629,
+     -5.64413
+    ],
+    [
+     9.4162,
+     -5.64407
+    ],
+    [
+     9.41604,
+     -5.64393
+    ],
+    [
+     9.4159,
+     -5.64374
+    ],
+    [
+     9.41584,
+     -5.64365
+    ],
+    [
+     9.41578,
+     -5.64354
+    ],
+    [
+     9.41558,
+     -5.64335
+    ],
+    [
+     9.4165,
+     -5.64092
+    ],
+    [
+     9.44414,
+     -5.636
+    ],
+    [
+     9.4484,
+     -5.63768
+    ],
+    [
+     9.45056,
+     -5.64168
+    ],
+    [
+     9.45164,
+     -5.64644
+    ],
+    [
+     9.44186,
+     -5.66064
+    ]
+   ]
+  },
+  {
+   "id": "ali-kader",
+   "nom": "Ali Kader",
+   "centre": [
+    9.43521,
+    -5.63254
+   ],
+   "source": "OSM place=quarter",
+   "contour": [
+    [
+     9.4182,
+     -5.62699
+    ],
+    [
+     9.42691,
+     -5.62013
+    ],
+    [
+     9.43131,
+     -5.6192
+    ],
+    [
+     9.44414,
+     -5.636
+    ],
+    [
+     9.4165,
+     -5.64092
+    ]
+   ]
+  },
+  {
+   "id": "air-france",
+   "nom": "Air France",
+   "centre": [
+    9.44783,
+    -5.6245
+   ],
+   "source": "OSM place=suburb",
+   "contour": [
+    [
+     9.45908,
+     -5.61682
+    ],
+    [
+     9.44917,
+     -5.6347
+    ],
+    [
+     9.44229,
+     -5.61754
+    ],
+    [
+     9.455,
+     -5.61274
+    ]
+   ]
+  },
+  {
+   "id": "quartier-14",
+   "nom": "Quartier 14",
+   "centre": [
+    9.44311,
+    -5.62642
+   ],
+   "source": "OSM place=suburb",
+   "contour": [
+    [
+     9.44229,
+     -5.61754
+    ],
+    [
+     9.44917,
+     -5.6347
+    ],
+    [
+     9.4484,
+     -5.63768
+    ],
+    [
+     9.44414,
+     -5.636
+    ],
+    [
+     9.43131,
+     -5.6192
+    ],
+    [
+     9.43288,
+     -5.61817
+    ]
+   ]
+  },
+  {
+   "id": "soba",
+   "nom": "Soba",
+   "centre": [
+    9.44193,
+    -5.60862
+   ],
+   "source": "OSM place=suburb",
+   "contour": [
+    [
+     9.4367,
+     -5.60325
+    ],
+    [
+     9.45389,
+     -5.604
+    ],
+    [
+     9.455,
+     -5.61274
+    ],
+    [
+     9.44229,
+     -5.61754
+    ],
+    [
+     9.43288,
+     -5.61817
+    ]
+   ]
+  },
+  {
+   "id": "koumingekaha",
+   "nom": "Koumingékaha",
+   "centre": [
+    9.46662,
+    -5.60543
+   ],
+   "source": "OSM place=village",
+   "contour": [
+    [
+     9.45389,
+     -5.604
+    ],
+    [
+     9.48007,
+     -5.60516
+    ],
+    [
+     9.48094,
+     -5.6057
+    ],
+    [
+     9.48204,
+     -5.60609
+    ],
+    [
+     9.48316,
+     -5.60638
+    ],
+    [
+     9.48384,
+     -5.60656
+    ],
+    [
+     9.48417,
+     -5.60663
+    ],
+    [
+     9.48486,
+     -5.6068
+    ],
+    [
+     9.48548,
+     -5.60695
+    ],
+    [
+     9.4861,
+     -5.60711
+    ],
+    [
+     9.48687,
+     -5.60728
+    ],
+    [
+     9.48734,
+     -5.60742
+    ],
+    [
+     9.48756,
+     -5.60747
+    ],
+    [
+     9.48822,
+     -5.60762
+    ],
+    [
+     9.48842,
+     -5.60764
+    ],
+    [
+     9.48891,
+     -5.60771
+    ],
+    [
+     9.48909,
+     -5.6075
+    ],
+    [
+     9.49208,
+     -5.61318
+    ],
+    [
+     9.49183,
+     -5.61339
+    ],
+    [
+     9.46899,
+     -5.62008
+    ],
+    [
+     9.45908,
+     -5.61682
+    ],
+    [
+     9.455,
+     -5.61274
+    ]
+   ]
+  },
+  {
+   "id": "premafolo",
+   "nom": "Prémafolo",
+   "centre": [
+    9.42954,
+    -5.6054
+   ],
+   "source": "OSM place=neighbourhood",
+   "contour": [
+    [
+     9.42193,
+     -5.60259
+    ],
+    [
+     9.4367,
+     -5.60325
+    ],
+    [
+     9.43288,
+     -5.61817
+    ],
+    [
+     9.43131,
+     -5.6192
+    ],
+    [
+     9.42691,
+     -5.62013
+    ]
+   ]
+  },
+  {
+   "id": "nianelekaha",
+   "nom": "Nianélékaha",
+   "centre": [
+    9.41694,
+    -5.60903
+   ],
+   "source": "OSM place=village",
+   "contour": [
+    [
+     9.40699,
+     -5.61717
+    ],
+    [
+     9.41797,
+     -5.60242
+    ],
+    [
+     9.42193,
+     -5.60259
+    ],
+    [
+     9.42691,
+     -5.62013
+    ],
+    [
+     9.4182,
+     -5.62699
+    ]
+   ]
+  },
+  {
+   "id": "kpaterekaha",
+   "nom": "Kpaterekaha",
+   "centre": [
+    9.40037,
+    -5.62822
+   ],
+   "source": "OSM place=hamlet",
+   "contour": [
+    [
+     9.41558,
+     -5.64335
+    ],
+    [
+     9.41554,
+     -5.64331
+    ],
+    [
+     9.41543,
+     -5.64328
+    ],
+    [
+     9.41517,
+     -5.64322
+    ],
+    [
+     9.41506,
+     -5.64319
+    ],
+    [
+     9.41496,
+     -5.64313
+    ],
+    [
+     9.41487,
+     -5.64307
+    ],
+    [
+     9.41477,
+     -5.64299
+    ],
+    [
+     9.4147,
+     -5.6429
+    ],
+    [
+     9.41463,
+     -5.64281
+    ],
+    [
+     9.41454,
+     -5.64272
+    ],
+    [
+     9.41445,
+     -5.64268
+    ],
+    [
+     9.41433,
+     -5.64265
+    ],
+    [
+     9.4142,
+     -5.64261
+    ],
+    [
+     9.4141,
+     -5.64257
+    ],
+    [
+     9.41401,
+     -5.64251
+    ],
+    [
+     9.41382,
+     -5.64239
+    ],
+    [
+     9.41372,
+     -5.64233
+    ],
+    [
+     9.41362,
+     -5.64225
+    ],
+    [
+     9.41353,
+     -5.64219
+    ],
+    [
+     9.41343,
+     -5.64213
+    ],
+    [
+     9.41334,
+     -5.64207
+    ],
+    [
+     9.41315,
+     -5.64198
+    ],
+    [
+     9.41305,
+     -5.64194
+    ],
+    [
+     9.41284,
+     -5.64185
+    ],
+    [
+     9.41199,
+     -5.64125
+    ],
+    [
+     9.41139,
+     -5.64057
+    ],
+    [
+     9.41079,
+     -5.6402
+    ],
+    [
+     9.41033,
+     -5.63999
+    ],
+    [
+     9.40991,
+     -5.63937
+    ],
+    [
+     9.40941,
+     -5.63883
+    ],
+    [
+     9.40925,
+     -5.63868
+    ],
+    [
+     9.409,
+     -5.63841
+    ],
+    [
+     9.40876,
+     -5.63816
+    ],
+    [
+     9.40868,
+     -5.6381
+    ],
+    [
+     9.40849,
+     -5.63799
+    ],
+    [
+     9.40823,
+     -5.63777
+    ],
+    [
+     9.40817,
+     -5.63769
+    ],
+    [
+     9.4081,
+     -5.6376
+    ],
+    [
+     9.40805,
+     -5.6375
+    ],
+    [
+     9.40805,
+     -5.63739
+    ],
+    [
+     9.40801,
+     -5.63706
+    ],
+    [
+     9.40797,
+     -5.63696
+    ],
+    [
+     9.4079,
+     -5.63689
+    ],
+    [
+     9.4077,
+     -5.63676
+    ],
+    [
+     9.40662,
+     -5.63651
+    ],
+    [
+     9.40639,
+     -5.63643
+    ],
+    [
+     9.40619,
+     -5.6363
+    ],
+    [
+     9.40604,
+     -5.63613
+    ],
+    [
+     9.40576,
+     -5.63554
+    ],
+    [
+     9.40553,
+     -5.63515
+    ],
+    [
+     9.4052,
+     -5.63485
+    ],
+    [
+     9.40492,
+     -5.63447
+    ],
+    [
+     9.40475,
+     -5.6343
+    ],
+    [
+     9.40457,
+     -5.63419
+    ],
+    [
+     9.40442,
+     -5.63404
+    ],
+    [
+     9.40433,
+     -5.63385
+    ],
+    [
+     9.40422,
+     -5.63368
+    ],
+    [
+     9.40408,
+     -5.63352
+    ],
+    [
+     9.4039,
+     -5.6334
+    ],
+    [
+     9.40374,
+     -5.63326
+    ],
+    [
+     9.40344,
+     -5.63295
+    ],
+    [
+     9.40326,
+     -5.63282
+    ],
+    [
+     9.40307,
+     -5.63272
+    ],
+    [
+     9.40265,
+     -5.63267
+    ],
+    [
+     9.40244,
+     -5.63257
+    ],
+    [
+     9.40225,
+     -5.63247
+    ],
+    [
+     9.40199,
+     -5.63239
+    ],
+    [
+     9.40175,
+     -5.63197
+    ],
+    [
+     9.40163,
+     -5.63193
+    ],
+    [
+     9.40145,
+     -5.63198
+    ],
+    [
+     9.40116,
+     -5.63196
+    ],
+    [
+     9.40101,
+     -5.63184
+    ],
+    [
+     9.40087,
+     -5.63185
+    ],
+    [
+     9.40071,
+     -5.63179
+    ],
+    [
+     9.40055,
+     -5.63163
+    ],
+    [
+     9.40039,
+     -5.63158
+    ],
+    [
+     9.40011,
+     -5.63155
+    ],
+    [
+     9.39976,
+     -5.63156
+    ],
+    [
+     9.39902,
+     -5.63159
+    ],
+    [
+     9.39889,
+     -5.63156
+    ],
+    [
+     9.39855,
+     -5.63141
+    ],
+    [
+     9.39832,
+     -5.6313
+    ],
+    [
+     9.39817,
+     -5.63132
+    ],
+    [
+     9.39739,
+     -5.63128
+    ],
+    [
+     9.39721,
+     -5.63108
+    ],
+    [
+     9.39696,
+     -5.63092
+    ],
+    [
+     9.39675,
+     -5.63092
+    ],
+    [
+     9.40699,
+     -5.61717
+    ],
+    [
+     9.4182,
+     -5.62699
+    ],
+    [
+     9.4165,
+     -5.64092
+    ]
+   ]
+  }
+ ],
+ "marches": [
+  {
+   "id": "m-grand-marche",
+   "nom": "Grand marché de Korhogo",
+   "quartierId": "commerce",
+   "position": [
+    9.45901,
+    -5.63095
+   ]
+  },
+  {
+   "id": "m-koko",
+   "nom": "Marché de poisson de Koko",
+   "quartierId": "koko",
+   "position": [
+    9.45795,
+    -5.63942
+   ]
+  },
+  {
+   "id": "m-haoussabougou",
+   "nom": "Marché de Haoussabougou",
+   "quartierId": "haoussabougou",
+   "position": [
+    9.47012,
+    -5.63527
+   ]
+  },
+  {
+   "id": "m-sossoribougou",
+   "nom": "Marché de Sossoribougou",
+   "quartierId": "sossoribougou",
+   "position": [
+    9.4778,
+    -5.64425
+   ]
+  },
+  {
+   "id": "m-residentiel",
+   "nom": "Petit marché du Résidentiel 3",
+   "quartierId": "residentiel",
+   "position": [
+    9.48523,
+    -5.63917
+   ]
+  },
+  {
+   "id": "m-nouveau-quartier",
+   "nom": "Petit marché du Nouveau Quartier",
+   "quartierId": "nouveau-quartier",
+   "position": [
+    9.46061,
+    -5.65888
+   ]
+  }
+ ],
+ "taxes": [
+  {
+   "code": "DPM",
+   "libelle": "Droit de place au marché",
+   "description": "Occupation d’un étal ou d’une place dans un marché municipal.",
+   "baseLegale": "Délibération du Conseil municipal de Korhogo (tarifs de test, à remplacer par les tarifs votés)",
+   "tarifMensuel": 6000,
+   "frequences": [
+    "journaliere",
+    "hebdomadaire",
+    "mensuelle"
+   ],
+   "icone": "panier"
+  },
+  {
+   "code": "TFPCA",
+   "libelle": "Taxe forfaitaire des petits commerçants et artisans",
+   "description": "Taxe due par les commerçants et artisans dont le chiffre d’affaires est inférieur au seuil légal.",
+   "baseLegale": "Délibération du Conseil municipal de Korhogo (tarifs de test, à remplacer par les tarifs votés)",
+   "tarifMensuel": 5000,
+   "frequences": [
+    "mensuelle",
+    "trimestrielle",
+    "annuelle"
+   ],
+   "icone": "recu"
+  },
+  {
+   "code": "ODP",
+   "libelle": "Occupation du domaine public",
+   "description": "Terrasse, étal ou installation sur le trottoir ou la voie publique.",
+   "baseLegale": "Délibération du Conseil municipal de Korhogo (tarifs de test, à remplacer par les tarifs votés)",
+   "tarifMensuel": 4000,
+   "frequences": [
+    "journaliere",
+    "mensuelle",
+    "annuelle"
+   ],
+   "icone": "route"
+  },
+  {
+   "code": "PUB",
+   "libelle": "Taxe sur la publicité (enseigne)",
+   "description": "Enseigne, panneau ou support publicitaire visible depuis la voie publique.",
+   "baseLegale": "Délibération du Conseil municipal de Korhogo (tarifs de test, à remplacer par les tarifs votés)",
+   "tarifMensuel": 2500,
+   "frequences": [
+    "annuelle"
+   ],
+   "icone": "publicite"
+  },
+  {
+   "code": "STA",
+   "libelle": "Taxe de stationnement",
+   "description": "Taxis communaux, motos-taxis et tricycles stationnant sur la commune.",
+   "baseLegale": "Délibération du Conseil municipal de Korhogo (tarifs de test, à remplacer par les tarifs votés)",
+   "tarifMensuel": 7500,
+   "frequences": [
+    "journaliere",
+    "mensuelle"
+   ],
+   "icone": "taxi"
+  }
+ ],
+ "categories": [
+  {
+   "id": "boutique",
+   "libelle": "Boutique",
+   "icone": "boutique",
+   "auMarche": false,
+   "taxes": {
+    "TFPCA": "mensuelle"
+   }
+  },
+  {
+   "id": "magasin",
+   "libelle": "Magasin / dépôt",
+   "icone": "magasin",
+   "auMarche": false,
+   "taxes": {
+    "TFPCA": "mensuelle"
+   }
+  },
+  {
+   "id": "etal",
+   "libelle": "Étal de marché",
+   "icone": "panier",
+   "auMarche": true,
+   "taxes": {
+    "DPM": "journaliere"
+   }
+  },
+  {
+   "id": "kiosque",
+   "libelle": "Kiosque",
+   "icone": "kiosque",
+   "auMarche": false,
+   "taxes": {
+    "TFPCA": "mensuelle"
+   }
+  },
+  {
+   "id": "atelier",
+   "libelle": "Atelier",
+   "icone": "atelier",
+   "auMarche": false,
+   "taxes": {
+    "TFPCA": "mensuelle"
+   }
+  },
+  {
+   "id": "maquis",
+   "libelle": "Maquis / restaurant",
+   "icone": "restaurant",
+   "auMarche": false,
+   "taxes": {
+    "TFPCA": "mensuelle"
+   }
+  },
+  {
+   "id": "transport",
+   "libelle": "Transport (taxi, moto, tricycle)",
+   "icone": "taxi",
+   "auMarche": false,
+   "taxes": {
+    "STA": "journaliere"
+   }
+  },
+  {
+   "id": "panneau",
+   "libelle": "Panneau publicitaire",
+   "icone": "publicite",
+   "auMarche": false,
+   "taxes": {
+    "PUB": "annuelle"
+   }
+  }
+ ],
+ "activites": [
+  {
+   "id": "boutique.alimentation-generale",
+   "libelle": "Alimentation générale",
+   "categorieId": "boutique"
+  },
+  {
+   "id": "boutique.boutique-de-pagnes",
+   "libelle": "Boutique de pagnes",
+   "categorieId": "boutique"
+  },
+  {
+   "id": "boutique.vente-de-telephones-et-accessoires",
+   "libelle": "Vente de téléphones et accessoires",
+   "categorieId": "boutique"
+  },
+  {
+   "id": "boutique.vente-de-produits-cosmetiques",
+   "libelle": "Vente de produits cosmétiques",
+   "categorieId": "boutique"
+  },
+  {
+   "id": "boutique.librairie-papeterie",
+   "libelle": "Librairie – papeterie",
+   "categorieId": "boutique"
+  },
+  {
+   "id": "boutique.boulangerie-patisserie",
+   "libelle": "Boulangerie – pâtisserie",
+   "categorieId": "boutique"
+  },
+  {
+   "id": "boutique.vente-de-pieces-detachees",
+   "libelle": "Vente de pièces détachées",
+   "categorieId": "boutique"
+  },
+  {
+   "id": "magasin.quincaillerie",
+   "libelle": "Quincaillerie",
+   "categorieId": "magasin"
+  },
+  {
+   "id": "magasin.depot-de-boissons",
+   "libelle": "Dépôt de boissons",
+   "categorieId": "magasin"
+  },
+  {
+   "id": "magasin.magasin-de-cereales",
+   "libelle": "Magasin de céréales",
+   "categorieId": "magasin"
+  },
+  {
+   "id": "magasin.achat-de-noix-de-cajou",
+   "libelle": "Achat de noix de cajou",
+   "categorieId": "magasin"
+  },
+  {
+   "id": "magasin.materiaux-de-construction",
+   "libelle": "Matériaux de construction",
+   "categorieId": "magasin"
+  },
+  {
+   "id": "magasin.depot-de-gaz",
+   "libelle": "Dépôt de gaz",
+   "categorieId": "magasin"
+  },
+  {
+   "id": "etal.vente-de-vivriers",
+   "libelle": "Vente de vivriers",
+   "categorieId": "etal"
+  },
+  {
+   "id": "etal.vente-de-produits-cosmetiques",
+   "libelle": "Vente de produits cosmétiques",
+   "categorieId": "etal"
+  },
+  {
+   "id": "etal.poissonnerie",
+   "libelle": "Poissonnerie",
+   "categorieId": "etal"
+  },
+  {
+   "id": "etal.boucherie",
+   "libelle": "Boucherie",
+   "categorieId": "etal"
+  },
+  {
+   "id": "etal.vente-de-pagnes",
+   "libelle": "Vente de pagnes",
+   "categorieId": "etal"
+  },
+  {
+   "id": "etal.vente-de-condiments",
+   "libelle": "Vente de condiments",
+   "categorieId": "etal"
+  },
+  {
+   "id": "etal.friperie",
+   "libelle": "Friperie",
+   "categorieId": "etal"
+  },
+  {
+   "id": "kiosque.transfert-dargent-mobile-money",
+   "libelle": "Transfert d’argent – mobile money",
+   "categorieId": "kiosque"
+  },
+  {
+   "id": "kiosque.recharges-telephoniques",
+   "libelle": "Recharges téléphoniques",
+   "categorieId": "kiosque"
+  },
+  {
+   "id": "atelier.salon-de-coiffure",
+   "libelle": "Salon de coiffure",
+   "categorieId": "atelier"
+  },
+  {
+   "id": "atelier.atelier-de-couture",
+   "libelle": "Atelier de couture",
+   "categorieId": "atelier"
+  },
+  {
+   "id": "atelier.garage-moto",
+   "libelle": "Garage moto",
+   "categorieId": "atelier"
+  },
+  {
+   "id": "atelier.menuiserie",
+   "libelle": "Menuiserie",
+   "categorieId": "atelier"
+  },
+  {
+   "id": "atelier.soudure",
+   "libelle": "Soudure",
+   "categorieId": "atelier"
+  },
+  {
+   "id": "atelier.reparation-de-telephones",
+   "libelle": "Réparation de téléphones",
+   "categorieId": "atelier"
+  },
+  {
+   "id": "atelier.tissage-toiles-de-korhogo",
+   "libelle": "Tissage – toiles de Korhogo",
+   "categorieId": "atelier"
+  },
+  {
+   "id": "maquis.maquis-restaurant",
+   "libelle": "Maquis – restaurant",
+   "categorieId": "maquis"
+  },
+  {
+   "id": "maquis.bar-buvette",
+   "libelle": "Bar – buvette",
+   "categorieId": "maquis"
+  },
+  {
+   "id": "maquis.vente-de-tchapalo",
+   "libelle": "Vente de tchapalo",
+   "categorieId": "maquis"
+  },
+  {
+   "id": "maquis.restauration-rapide",
+   "libelle": "Restauration rapide",
+   "categorieId": "maquis"
+  },
+  {
+   "id": "transport.taxi-communal",
+   "libelle": "Taxi communal",
+   "categorieId": "transport"
+  },
+  {
+   "id": "transport.moto-taxi",
+   "libelle": "Moto-taxi",
+   "categorieId": "transport"
+  },
+  {
+   "id": "transport.tricycle-de-transport",
+   "libelle": "Tricycle de transport",
+   "categorieId": "transport"
+  },
+  {
+   "id": "panneau.enseigne-lumineuse",
+   "libelle": "Enseigne lumineuse",
+   "categorieId": "panneau"
+  },
+  {
+   "id": "panneau.panneau-publicitaire",
+   "libelle": "Panneau publicitaire",
+   "categorieId": "panneau"
+  }
+ ],
+ "_quartiers": "Découpage provisoire : chaque quartier est ancré sur une position réelle (OpenStreetMap, champ 'source') et regroupe la partie de la commune la plus proche de ce point. À remplacer par les limites officielles de la mairie (service technique / cadastre) dès qu'elles sont disponibles : il suffit de remplacer le champ 'contour'."
+}
